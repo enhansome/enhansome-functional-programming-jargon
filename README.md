@@ -1832,10 +1832,10 @@ A function which returns a valid result for all inputs defined in its type. This
 
 ## Functional Programming Libraries in JavaScript
 
-* [lodash](https://github.com/lodash/lodash) ⭐ 61,305 | 🐛 129 | 🌐 JavaScript | 📅 2026-10-01
-* [Immutable](https://github.com/facebook/immutable-js/) ⭐ 33,014 | 🐛 159 | 🌐 TypeScript | 📅 2026-11-24
-* [Immer](https://github.com/mweststrate/immer) ⭐ 29,005 | 🐛 49 | 🌐 JavaScript | 📅 2026-11-26
-* [Underscore.js](https://github.com/jashkenas/underscore) ⭐ 27,294 | 🐛 53 | 🌐 JavaScript | 📅 2026-10-15
+* [lodash](https://github.com/lodash/lodash) ⭐ 61,300 | 🐛 129 | 🌐 JavaScript | 📅 2026-10-01
+* [Immutable](https://github.com/facebook/immutable-js/) ⭐ 33,015 | 🐛 159 | 🌐 TypeScript | 📅 2026-11-24
+* [Immer](https://github.com/mweststrate/immer) ⭐ 29,007 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-28
+* [Underscore.js](https://github.com/jashkenas/underscore) ⭐ 27,292 | 🐛 53 | 🌐 JavaScript | 📅 2026-10-15
 * [Ramda](https://github.com/ramda/ramda) ⭐ 24,056 | 🐛 182 | 🌐 JavaScript | 📅 2026-10-12
 * [fp-ts](https://github.com/gcanti/fp-ts) ⭐ 11,558 | 🐛 190 | 🌐 TypeScript | 📅 2026-04-20
 * [Lazy.js](https://github.com/dtao/lazy.js) ⭐ 5,956 | 🐛 59 | 🌐 JavaScript | 📅 2020-07-15
@@ -1856,4 +1856,4 @@ A function which returns a valid result for all inputs defined in its type. This
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

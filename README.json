@@ -737,7 +737,7 @@
             "open_issues": 129,
             "owner": "lodash",
             "repo": "lodash",
-            "stars": 61305,
+            "stars": 61300,
             "topics": [
               "javascript",
               "lodash",
@@ -763,7 +763,7 @@
             "open_issues": 159,
             "owner": "immutable-js",
             "repo": "immutable-js",
-            "stars": 33014,
+            "stars": 33015,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -780,11 +780,11 @@
             "id": 115720575,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T19:50:51Z",
-            "open_issues": 49,
+            "last_commit": "2026-11-28T19:20:24Z",
+            "open_issues": 50,
             "owner": "immerjs",
             "repo": "immer",
-            "stars": 29005,
+            "stars": 29007,
             "topics": [
               "immutable",
               "immutables",
@@ -811,7 +811,7 @@
             "open_issues": 53,
             "owner": "jashkenas",
             "repo": "underscore",
-            "stars": 27294,
+            "stars": 27292,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -1115,7 +1115,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:49:34.232Z",
+    "last_updated": "2026-11-29T02:57:27.206Z",
     "original_repository_info": {
       "archived": false,
       "description": "Jargon from the functional programming world in simple terms!",
