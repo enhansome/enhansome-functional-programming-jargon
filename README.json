@@ -675,7 +675,7 @@
             "open_issues": 182,
             "owner": "ramda",
             "repo": "ramda",
-            "stars": 24056,
+            "stars": 24054,
             "topics": [
               "javascript",
               "ramda"
@@ -737,7 +737,7 @@
             "open_issues": 129,
             "owner": "lodash",
             "repo": "lodash",
-            "stars": 61300,
+            "stars": 61325,
             "topics": [
               "javascript",
               "lodash",
@@ -763,7 +763,7 @@
             "open_issues": 159,
             "owner": "immutable-js",
             "repo": "immutable-js",
-            "stars": 33015,
+            "stars": 33013,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -780,11 +780,11 @@
             "id": 115720575,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T19:20:24Z",
+            "last_commit": "2026-11-29T21:25:04Z",
             "open_issues": 50,
             "owner": "immerjs",
             "repo": "immer",
-            "stars": 29007,
+            "stars": 29006,
             "topics": [
               "immutable",
               "immutables",
@@ -811,7 +811,7 @@
             "open_issues": 53,
             "owner": "jashkenas",
             "repo": "underscore",
-            "stars": 27292,
+            "stars": 27290,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -832,7 +832,7 @@
             "open_issues": 182,
             "owner": "ramda",
             "repo": "ramda",
-            "stars": 24056,
+            "stars": 24054,
             "topics": [
               "javascript",
               "ramda"
@@ -1115,7 +1115,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:57:27.206Z",
+    "last_updated": "2026-11-30T03:17:49.646Z",
     "original_repository_info": {
       "archived": false,
       "description": "Jargon from the functional programming world in simple terms!",
