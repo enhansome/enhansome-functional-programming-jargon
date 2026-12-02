@@ -327,7 +327,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -359,7 +359,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -391,7 +391,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -423,7 +423,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -455,7 +455,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -481,7 +481,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -513,7 +513,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -675,7 +675,7 @@
             "open_issues": 183,
             "owner": "ramda",
             "repo": "ramda",
-            "stars": 24055,
+            "stars": 24057,
             "topics": [
               "javascript",
               "ramda"
@@ -705,7 +705,7 @@
             "open_issues": 37,
             "owner": "fantasyland",
             "repo": "fantasy-land",
-            "stars": 10245,
+            "stars": 10246,
             "topics": [
               "fantasy-land",
               "functional",
@@ -737,7 +737,7 @@
             "open_issues": 130,
             "owner": "lodash",
             "repo": "lodash",
-            "stars": 61349,
+            "stars": 61366,
             "topics": [
               "javascript",
               "lodash",
@@ -759,11 +759,11 @@
             "id": 21413198,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T21:28:29Z",
-            "open_issues": 159,
+            "last_commit": "2026-12-02T15:04:26Z",
+            "open_issues": 158,
             "owner": "immutable-js",
             "repo": "immutable-js",
-            "stars": 33011,
+            "stars": 33012,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -780,8 +780,8 @@
             "id": 115720575,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:58:07Z",
-            "open_issues": 53,
+            "last_commit": "2026-12-02T07:51:33Z",
+            "open_issues": 57,
             "owner": "immerjs",
             "repo": "immer",
             "stars": 29005,
@@ -811,7 +811,7 @@
             "open_issues": 53,
             "owner": "jashkenas",
             "repo": "underscore",
-            "stars": 27290,
+            "stars": 27289,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -832,7 +832,7 @@
             "open_issues": 183,
             "owner": "ramda",
             "repo": "ramda",
-            "stars": 24055,
+            "stars": 24057,
             "topics": [
               "javascript",
               "ramda"
@@ -856,7 +856,7 @@
             "open_issues": 190,
             "owner": "gcanti",
             "repo": "fp-ts",
-            "stars": 11558,
+            "stars": 11559,
             "topics": [
               "algebraic-data-types",
               "functional-programming",
@@ -881,7 +881,7 @@
             "open_issues": 59,
             "owner": "dtao",
             "repo": "lazy.js",
-            "stars": 5956,
+            "stars": 5955,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -902,7 +902,7 @@
             "open_issues": 64,
             "owner": "swannodette",
             "repo": "mori",
-            "stars": 3372,
+            "stars": 3371,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:02.815Z"
@@ -1115,7 +1115,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:39:55.139Z",
+    "last_updated": "2026-12-02T17:22:04.988Z",
     "original_repository_info": {
       "archived": false,
       "description": "Jargon from the functional programming world in simple terms!",
@@ -1127,7 +1127,7 @@
       "open_issues": 28,
       "owner": "hemanth",
       "repo": "functional-programming-jargon",
-      "stars": 18745,
+      "stars": 18746,
       "topics": [
         "awesome-list",
         "education",
